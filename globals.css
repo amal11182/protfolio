@@ -1,0 +1,38 @@
+:root {
+  --bg: #12191a;
+  --surface: #1b2426;
+  --text: #f3f1e7;
+  --text-muted: #9db0aa;
+  --accent: #7fbe8c;
+  --accent-2: #f2c14e;
+  --border: rgba(243, 241, 231, 0.12);
+  --font-body: -apple-system, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
